@@ -1,1 +1,23 @@
-{"dependencies":{"aegis-lib-core":"file:../aegis-lib-core"},"description":"河川・ダム観測値 (国土交通省「川の防災情報」) の取り込みライブラリ (Aegis ハブ種別ライブラリ)","devDependencies":{"@types/node":"^22.0.0","typescript":"^5.9.3"},"engines":{"node":">=22"},"main":"dist/src/index.js","name":"aegis-lib-kawabou","scripts":{"build":"tsc -p tsconfig.json","test":"npm run build && node --test dist/tests/*.test.js"},"type":"module","types":"dist/src/index.d.ts","version":"0.1.0"}
+{
+  "dependencies": {
+    "aegis-lib-core": "github:aegis-app/aegis-lib-core#v0.1.1"
+  },
+  "description": "河川・ダム観測値 (国土交通省「川の防災情報」) の取り込みライブラリ (Aegis ハブ種別ライブラリ)",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "dist/src/index.js",
+  "name": "aegis-lib-kawabou",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test dist/tests/*.test.js"
+  },
+  "type": "module",
+  "types": "dist/src/index.d.ts",
+  "version": "0.1.1"
+}
